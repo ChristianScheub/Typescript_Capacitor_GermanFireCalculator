@@ -64,18 +64,49 @@ jobs:
           security list-keychains -d user -s "${KEYCHAIN_PATH}" $(security list-keychains -d user | tr -d '"')
 
       - name: Import distribution certificate
+        env:
+          P12_BASE64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
+          P12_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
         run: |
-          CERT_PATH="$RUNNER_TEMP/cert.p12"
-          echo "${{ secrets.IOS_CERTIFICATE_BASE64 }}" | openssl base64 -d -A > "${CERT_PATH}"
-          security import "${CERT_PATH}" \
-            -k "${KEYCHAIN_PATH}" \
-            -P "${{ secrets.IOS_CERTIFICATE_PASSWORD }}" \
-            -T /usr/bin/codesign \
-            -T /usr/bin/xcodebuild
+          CERT_DIR=$(mktemp -d "$RUNNER_TEMP/cert.XXXXXX")
+          trap 'rm -rf "$CERT_DIR"' EXIT
+          CERT_PATH="$CERT_DIR/cert.p12"
+
+          # Decode (strip any whitespace / line breaks the secret may contain)
+          printf '%s' "$P12_BASE64" | tr -d ' \r\n' | base64 -D > "$CERT_PATH"
+          echo "Decoded certificate: $(wc -c < "$CERT_PATH" | tr -d ' ') bytes, $(openssl version)"
+
+          # OpenSSL 3+ needs -legacy for RC2/3DES-encrypted .p12 files (LibreSSL has no such flag)
+          p12() { openssl pkcs12 -legacy "$@" 2>/dev/null || openssl pkcs12 "$@"; }
+
+          # Diagnostics only (algorithms and MAC, no key material)
+          { openssl pkcs12 -legacy -in "$CERT_PATH" -passin env:P12_PASSWORD -info -noout 2>&1 \
+            || openssl pkcs12 -in "$CERT_PATH" -passin env:P12_PASSWORD -info -noout 2>&1; } \
+            | grep -E "MAC|PKCS7|Shrouded|Bag|error" || true
+
+          if security import "$CERT_PATH" -f pkcs12 -k "$KEYCHAIN_PATH" -P "$P12_PASSWORD" \
+               -T /usr/bin/codesign -T /usr/bin/xcodebuild; then
+            echo "Imported certificate as PKCS#12"
+          else
+            # Newer macOS versions reject some PKCS#12 encodings ("Unknown format in import").
+            # Fall back to importing key (traditional RSA PEM) and certificate separately.
+            echo "::warning::PKCS#12 import failed, importing key and certificate as PEM instead"
+            p12 -in "$CERT_PATH" -passin env:P12_PASSWORD -nocerts -nodes -out "$CERT_DIR/key-p8.pem"
+            p12 -in "$CERT_PATH" -passin env:P12_PASSWORD -clcerts -nokeys -out "$CERT_DIR/cert.pem"
+            openssl pkey -in "$CERT_DIR/key-p8.pem" -traditional -out "$CERT_DIR/key.pem" 2>/dev/null \
+              || openssl rsa -in "$CERT_DIR/key-p8.pem" -out "$CERT_DIR/key.pem"
+            security import "$CERT_DIR/key.pem" -f openssl -t priv -k "$KEYCHAIN_PATH" \
+              -T /usr/bin/codesign -T /usr/bin/xcodebuild
+            security import "$CERT_DIR/cert.pem" -f x509 -t cert -k "$KEYCHAIN_PATH"
+          fi
+
           security set-key-partition-list \
             -S apple-tool:,apple: \
             -s -k "${KEYCHAIN_PASSWORD}" \
             "${KEYCHAIN_PATH}"
+
+          echo "Signing identities in build keychain:"
+          security find-identity -v -p codesigning "$KEYCHAIN_PATH"
 
       - name: Install provisioning profile
         run: |
@@ -146,7 +177,7 @@ jobs:
             -archivePath "$RUNNER_TEMP/FireRechner.xcarchive" \
             -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-export.plist" \
             -exportPath "$RUNNER_TEMP/export"
-          VERSION="${GITHUB_REF_NAME:-dev}"
+          VERSION="v${VERSION_NAME}"
           cp "$RUNNER_TEMP/export/App.ipa" "fireCalculator-${VERSION}.ipa"
           echo "IPA_PATH=fireCalculator-${VERSION}.ipa" >> "$GITHUB_ENV"
 
@@ -166,6 +197,7 @@ jobs:
       - name: Upload IPA to GitHub Release
         uses: softprops/action-gh-release@v3
         with:
+          tag_name: v${{ env.VERSION_NAME }}   # also works for manual re-runs (workflow_dispatch)
           generate_release_notes: false   # Android-Job schreibt die Notes
           files: ${{ env.IPA_PATH }}
 
