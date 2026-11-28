@@ -185,3 +185,13 @@ git push origin main v1.0.14              # triggers Pages, GitHub Release, Goog
 ```
 
 No manual `versionCode` / `MARKETING_VERSION` bumps are needed for CI builds. The fallbacks in `android/app/build.gradle` and the Xcode project only apply to local builds.
+
+## CI Secret Decoding (`ciDecodeSecret.js`)
+
+Used by the iOS workflow to decode the base64 secrets `IOS_CERTIFICATE_BASE64` (.p12), `IOS_PROVISIONING_PROFILE_BASE64` (.mobileprovision) and `ASC_API_KEY_BASE64` (.p8). It tolerates common copy & paste defects (zsh `%` end marker, quotes, line breaks, literal `\n`, URL-safe base64), logs only metadata, and checks the decoded format (`der` or `pem`).
+
+To (re-)create such a secret on macOS:
+
+```bash
+base64 -i certificate.p12 | tr -d "\n" | pbcopy   # then paste into GitHub → Settings → Secrets
+```
