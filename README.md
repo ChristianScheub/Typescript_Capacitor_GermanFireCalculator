@@ -125,8 +125,8 @@ Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
 Builds the app for production to the `dist` folder.
 Bundles React in production mode and optimizes the build for the best performance.
 
-### `npx license-checker --json --production --out licenses.json`
-Generates the JSON with the licenses of the NPM packages used. This can replace the existing license JSON under `src/legal/usedLibs/`.
+### `npx license-checker --json --production --out src/legal/usedLibs/licenses.json`
+Generates the JSON with the licenses of the NPM packages used (via [`@lizenz/checker`](https://www.npmjs.com/package/@lizenz/checker), requires Node.js ≥ 24). This runs automatically as part of `npm run build` (prebuild step), so the list in `src/legal/usedLibs/` is always up to date.
 
 ## Expanding the ESLint configuration
 
@@ -180,31 +180,31 @@ export default defineConfig([
 ## Used NPM Modules
 According to the command `npm list` you can see the deeper NPM modules used and which of these are used in the `licenses.json`.
 
-<br /> ├── @capacitor-community/admob@8.0.0
-<br /> ├── @capacitor/android@8.3.0
-<br /> ├── @capacitor/cli@8.3.0
-<br /> ├── @capacitor/core@8.3.0
-<br /> ├── @capacitor/ios@8.3.0
-<br /> ├── @capacitor/share@8.0.1
-<br /> ├── @eslint/js@9.39.4
+<br /> ├── @capacitor-community/admob@8.5.1
+<br /> ├── @capacitor/android@8.6.3
+<br /> ├── @capacitor/cli@8.6.3
+<br /> ├── @capacitor/core@8.6.3
+<br /> ├── @capacitor/ios@8.6.3
+<br /> ├── @capacitor/share@8.0.3
+<br /> ├── @eslint/js@10.0.1
+<br /> ├── @lizenz/checker@0.0.2
 <br /> ├── @types/jest@30.0.0
-<br /> ├── @types/node@24.12.2
-<br /> ├── @types/react-dom@19.2.3
-<br /> ├── @types/react@19.2.14
-<br /> ├── @vitejs/plugin-react@6.0.1
-<br /> ├── @vitest/coverage-v8@3.2.4
-<br /> ├── eslint-plugin-react-hooks@7.0.1
-<br /> ├── eslint-plugin-react-refresh@0.5.2
-<br /> ├── eslint@9.39.4
-<br /> ├── globals@17.4.0
-<br /> ├── i18next-browser-languagedetector@8.2.1
-<br /> ├── i18next@26.0.3
-<br /> ├── jsdom@27.0.1
-<br /> ├── license-checker@25.0.1
-<br /> ├── react-dom@19.2.4
-<br /> ├── react-i18next@17.0.2
-<br /> ├── react@19.2.4
-<br /> ├── typescript-eslint@8.58.0
-<br /> ├── typescript@6.0.2
-<br /> ├── vite@8.0.8
-<br /> └── vitest@3.2.4
+<br /> ├── @types/node@24.19.4
+<br /> ├── @types/react-dom@19.3.0
+<br /> ├── @types/react@19.3.3
+<br /> ├── @vitejs/plugin-react@6.3.0
+<br /> ├── @vitest/coverage-v8@5.1.2
+<br /> ├── eslint-plugin-react-hooks@7.1.1
+<br /> ├── eslint-plugin-react-refresh@0.5.8
+<br /> ├── eslint@10.16.0
+<br /> ├── globals@17.14.0
+<br /> ├── i18next-browser-languagedetector@8.3.1
+<br /> ├── i18next@27.2.10
+<br /> ├── jsdom@31.0.1
+<br /> ├── react-dom@19.3.1
+<br /> ├── react-i18next@18.0.3
+<br /> ├── react@19.3.1
+<br /> ├── typescript-eslint@8.74.0
+<br /> ├── typescript@6.0.3
+<br /> ├── vite@8.4.0
+<br /> └── vitest@5.1.2
