@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import type { TFunction } from 'i18next';
 import { fmtM } from '../../services/monteCarloCalculator';
 import type { FanDataPoint } from '../../services/monteCarloCalculator';
 
@@ -19,7 +20,7 @@ interface TooltipProps {
   PAD_T: number;
   FS: number;
   simplifiedTooltip: boolean;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }
 
 interface ChartLayout {

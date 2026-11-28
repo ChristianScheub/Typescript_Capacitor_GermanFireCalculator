@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { exportDataService } from '../index';
 
 // ---------------------------------------------------------------------------
@@ -16,6 +16,11 @@ vi.mock('@capacitor/share', () => ({
 // DOM helpers
 // ---------------------------------------------------------------------------
 
+// Capture the real implementation once, before any spy is installed. Since
+// vitest 4, spying on an already-spied method returns the same spy, so binding
+// document.createElement inside a test would bind the spy and recurse.
+const realCreateElement = document.createElement.bind(document);
+
 function mockBlobAndUrl() {
   const clickSpy = vi.fn();
   const revokeUrlSpy = vi.fn();
@@ -25,7 +30,7 @@ function mockBlobAndUrl() {
   globalThis.URL.revokeObjectURL = revokeUrlSpy;
 
   // Intercept document.createElement('a')
-  const origCreate = document.createElement.bind(document);
+  const origCreate = realCreateElement;
   vi.spyOn(document, 'createElement').mockImplementation((tag: string) => {
     if (tag === 'a') {
       const el = origCreate('a');
@@ -46,6 +51,10 @@ describe('exportDataService.exportFireState – web platform', () => {
   beforeEach(() => {
     localStorage.clear();
     vi.clearAllMocks();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
   });
 
   it('returns a Promise', () => {
@@ -69,7 +78,7 @@ describe('exportDataService.exportFireState – web platform', () => {
   it('sets download filename on the anchor element', async () => {
     mockBlobAndUrl();
     let capturedAnchor: HTMLAnchorElement | null = null;
-    const origCreate2 = document.createElement.bind(document);
+    const origCreate2 = realCreateElement;
     vi.spyOn(document, 'createElement').mockImplementation((tag: string) => {
       const el = origCreate2(tag);
       if (tag === 'a') {

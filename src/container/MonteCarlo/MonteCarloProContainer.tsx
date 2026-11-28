@@ -1,12 +1,12 @@
-import { useState, useMemo, useCallback, useEffect } from 'react';
+import { useState, useMemo, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useFireContext } from '../../context/useFireContext';
-import { calcMonteCarloPro, getRisiko, fmtEuro } from '../../services/monteCarloCalculator';
+import { useSyncedSimRange } from '../../hooks/monteCarlo/useSyncedSimRange';
+import { calcMonteCarloPro, getRisiko, fmtEuro, type MonteCarloResult } from '../../services/monteCarloCalculator';
 import { fireService, FIRE_CONSTANTS, fmtPercent } from '../../services/fire';
 import { HelperService } from '../../services/helper';
-import type { MonteCarloResult } from '../../services/monteCarloCalculator';
 import { MonteCarloView } from '../../views/MonteCarloView';
-import type { SimConfig, SimRange, DrawdownConfig } from '../../views/MonteCarloView';
+import type { SimConfig, DrawdownConfig } from '../../views/MonteCarloView';
 import { FullscreenMonteCarloContainer } from './FullscreenMonteCarloContainer';
 
 export function MonteCarloProContainer() {
@@ -19,19 +19,11 @@ export function MonteCarloProContainer() {
     volatility: 12.5,
   });
 
-  const [simRange, setSimRange] = useState<SimRange>({
-    startCapital: fireTarget,
-    startYear: fireDate.year,
-    endYear: fireDate.year + Math.max(1, 100 - (state.currentAge + Math.max(0, fireDate.year - new Date().getFullYear()))),
-  });
-
-  useEffect(() => {
-    setSimRange(prev => ({
-      ...prev,
-      startCapital: fireTarget,
-      startYear: fireDate.year,
-    }));
-  }, [fireTarget, fireDate.year]);
+  const [simRange, setSimRange] = useSyncedSimRange(
+    fireTarget,
+    fireDate.year,
+    fireDate.year + Math.max(1, 100 - (state.currentAge + Math.max(0, fireDate.year - new Date().getFullYear()))),
+  );
 
   const defaultMonthlyWithdrawal = useMemo(() => {
     const baseExpenses = state.fixedExpenses + state.variableExpenses;

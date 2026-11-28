@@ -4,99 +4,127 @@
     "repository": "https://github.com/babel/babel",
     "publisher": "The Babel Team",
     "url": "https://babel.dev/team",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@babel/runtime",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@babel/runtime/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@babel/runtime",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@babel/runtime/LICENSE"
   },
-  "@capacitor-community/admob@8.0.0": {
+  "@capacitor-community/admob@8.5.1": {
     "licenses": "MIT",
     "repository": "https://github.com/capacitor-community/admob",
     "publisher": "Masahiko Sakakibara",
     "email": "sakakibara@rdlabo.jp",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor-community/admob",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor-community/admob/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor-community/admob",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor-community/admob/LICENSE"
   },
-  "@capacitor/android@8.3.0": {
+  "@capacitor/android@8.6.3": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
     "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/android",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/android/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/android",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/android/LICENSE"
   },
-  "@capacitor/core@8.3.0": {
+  "@capacitor/core@8.6.3": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
     "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/core",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/core/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/core",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/core/LICENSE"
   },
-  "@capacitor/ios@8.3.0": {
+  "@capacitor/ios@8.6.3": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor",
     "publisher": "Ionic Team",
     "email": "hi@ionic.io",
     "url": "https://ionic.io",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/ios",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/ios/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/ios",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/ios/LICENSE"
   },
-  "@capacitor/share@8.0.1": {
+  "@capacitor/share@8.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/ionic-team/capacitor-plugins",
     "publisher": "Ionic",
     "email": "hi@ionicframework.com",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/share",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@capacitor/share/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/share",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/share/LICENSE"
   },
   "@rdlabo/capacitor-docgen@0.4.1": {
     "licenses": "MIT",
     "repository": "https://github.com/rdlabo-team/capacitor-docgen",
     "publisher": "Ionic Team",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@rdlabo/capacitor-docgen",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@rdlabo/capacitor-docgen/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/LICENSE"
+  },
+  "@rdlabo/ionic-theme-utils@0.1.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rdlabo-dev/ionic-theme-utils",
+    "publisher": "Masahiko Sakakibara",
+    "email": "sakakibara@rdlabo.jp",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/ionic-theme-utils",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/ionic-theme-utils/LICENSE"
+  },
+  "@types/react@19.3.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@types/react",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@types/react/LICENSE"
+  },
+  "@webview-native-ui/engine@1.0.11": {
+    "licenses": "MIT",
+    "repository": "https://github.com/webview-native-ui/engine",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@webview-native-ui/engine",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@webview-native-ui/engine/LICENSE"
   },
   "colorette@2.0.20": {
     "licenses": "MIT",
     "repository": "https://github.com/jorgebucaran/colorette",
     "publisher": "Jorge Bucaran",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/colorette",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/colorette/LICENSE.md"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/colorette",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/colorette/LICENSE.md"
+  },
+  "csstype@3.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/frenic/csstype",
+    "publisher": "Fredrik Nicol",
+    "email": "fredrik.nicol@gmail.com",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/csstype",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/csstype/LICENSE"
   },
   "github-slugger@1.5.0": {
     "licenses": "ISC",
     "repository": "https://github.com/Flet/github-slugger",
     "publisher": "Dan Flettre",
     "email": "flettre@gmail.com",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/github-slugger",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/github-slugger/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/github-slugger",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/github-slugger/LICENSE"
   },
-  "html-parse-stringify@3.0.1": {
+  "html-parse-stringify@4.0.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/henrikjoreteg/html-parse-stringify",
+    "repository": "https://github.com/i18next/html-parse-stringify",
     "publisher": "Henrik Joreteg",
     "email": "henrik@joreteg.com",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/html-parse-stringify",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/html-parse-stringify/README.md"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/html-parse-stringify",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/html-parse-stringify/LICENSE"
   },
-  "i18next-browser-languagedetector@8.2.1": {
+  "i18next-browser-languagedetector@8.3.1": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/i18next-browser-languageDetector",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
     "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/i18next-browser-languagedetector",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/i18next-browser-languagedetector/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next-browser-languagedetector",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next-browser-languagedetector/LICENSE"
   },
-  "i18next@26.0.3": {
+  "i18next@27.2.10": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/i18next",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
     "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/i18next",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/i18next/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next/LICENSE"
   },
   "minimist@1.2.8": {
     "licenses": "MIT",
@@ -104,74 +132,61 @@
     "publisher": "James Halliday",
     "email": "mail@substack.net",
     "url": "http://substack.net",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/minimist",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/minimist/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/minimist",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/minimist/LICENSE"
   },
-  "react-dom@19.2.4": {
+  "react-dom@19.3.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react-dom",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react-dom/LICENSE"
+    "repository": "https://github.com/react/react",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react-dom",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react-dom/LICENSE"
   },
-  "react-i18next@17.0.2": {
+  "react-i18next@18.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/react-i18next",
     "publisher": "Jan Mühlemann",
     "email": "jan.muehlemann@gmail.com",
     "url": "https://github.com/jamuhl",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react-i18next",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react-i18next/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react-i18next",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react-i18next/LICENSE"
   },
-  "react@19.2.4": {
+  "react@19.3.1": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/react/LICENSE"
+    "repository": "https://github.com/react/react",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/react/LICENSE"
   },
-  "scheduler@0.27.0": {
+  "scheduler@0.28.0": {
     "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/scheduler",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/scheduler/LICENSE"
+    "repository": "https://github.com/react/react",
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/scheduler",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/scheduler/LICENSE"
   },
   "tslib@2.8.1": {
     "licenses": "0BSD",
     "repository": "https://github.com/Microsoft/tslib",
     "publisher": "Microsoft Corp.",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/tslib",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/tslib/LICENSE.txt"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/tslib",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/tslib/LICENSE.txt"
   },
   "typescript-capacitor-germanfirecalculator@1.0.7": {
     "licenses": "UNLICENSED",
     "private": true,
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/README.md"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/README.md"
   },
   "typescript@4.2.4": {
     "licenses": "Apache-2.0",
     "repository": "https://github.com/Microsoft/TypeScript",
     "publisher": "Microsoft Corp.",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript/LICENSE.txt"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript/LICENSE.txt"
   },
-  "typescript@6.0.2": {
+  "typescript@6.0.3": {
     "licenses": "Apache-2.0",
     "repository": "https://github.com/microsoft/TypeScript",
     "publisher": "Microsoft Corp.",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/typescript",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/typescript/LICENSE.txt"
-  },
-  "use-sync-external-store@1.6.0": {
-    "licenses": "MIT",
-    "repository": "https://github.com/facebook/react",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/use-sync-external-store",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/use-sync-external-store/LICENSE"
-  },
-  "void-elements@3.1.0": {
-    "licenses": "MIT",
-    "repository": "https://github.com/pugjs/void-elements",
-    "publisher": "hemanth.hm",
-    "path": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/void-elements",
-    "licenseFile": "/Users/christianscheub/Documents/Develope/ReactTypescriptFireCalculator/Typescript_Capacitor_GermanFireCalculator/node_modules/void-elements/LICENSE"
+    "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/typescript",
+    "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/typescript/LICENSE.txt"
   }
 }
