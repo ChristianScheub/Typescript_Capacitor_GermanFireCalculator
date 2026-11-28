@@ -190,8 +190,10 @@ No manual `versionCode` / `MARKETING_VERSION` bumps are needed for CI builds. Th
 
 Used by the iOS workflow to decode the base64 secrets `IOS_CERTIFICATE_BASE64` (.p12), `IOS_PROVISIONING_PROFILE_BASE64` (.mobileprovision) and `ASC_API_KEY_BASE64` (.p8). It tolerates common copy & paste defects (zsh `%` end marker, quotes, line breaks, literal `\n`, URL-safe base64), logs only metadata, and checks the decoded format (`der` or `pem`).
 
-To (re-)create such a secret on macOS:
+Expected secret format: the base64 of the file without line breaks, e.g. the output of:
 
 ```bash
-base64 -i certificate.p12 | tr -d "\n" | pbcopy   # then paste into GitHub → Settings → Secrets
+base64 -i certificate.p12 | tr -d "\n"
 ```
+
+The existing signing secrets must not be replaced; the decoder is designed to work with them as they are.

@@ -28,7 +28,7 @@ const [envName, outputPath, expected] = process.argv.slice(2);
 
 function fail(message) {
   console.error(`::error::${envName ?? 'secret'}: ${message}`);
-  console.error('Re-create the secret with: base64 -i <file> | tr -d "\\n" | pbcopy');
+  console.error('Expected format: base64 of the file, e.g. output of base64 -i <file> | tr -d "\\n"');
   process.exit(1);
 }
 
