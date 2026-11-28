@@ -30,16 +30,19 @@ jobs:
     steps:
       # ── 1. Source ────────────────────────────────────────────────────────────
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # ── 2. Web-Build ─────────────────────────────────────────────────────────
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 
+      - name: Derive version (tag must match package.json)
+        run: node scripts/ciVersion.js
+
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build web app
         run: npm run build
@@ -131,6 +134,8 @@ jobs:
             PROVISIONING_PROFILE_SPECIFIER="${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}" \
             DEVELOPMENT_TEAM="${{ secrets.APPLE_TEAM_ID }}" \
             OTHER_CODE_SIGN_FLAGS="--keychain ${KEYCHAIN_PATH}" \
+            MARKETING_VERSION="${VERSION_NAME}" \
+            CURRENT_PROJECT_VERSION="${IOS_BUILD_NUMBER}" \
             archive
 
       # ── 7. IPA exportieren ───────────────────────────────────────────────────
@@ -159,7 +164,7 @@ jobs:
 
       # ── 9. GitHub Release ────────────────────────────────────────────────────
       - name: Upload IPA to GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: false   # Android-Job schreibt die Notes
           files: ${{ env.IPA_PATH }}

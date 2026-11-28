@@ -162,3 +162,26 @@ npm run dev
 # Complete build with all checks
 npm run build
 ```
+
+## CI Versioning (`ciVersion.js`)
+
+Not a pre-build check: used by the GitHub Actions release workflows (Android, Google Play, iOS) to derive all store version numbers from **one** source, the `version` field in `package.json`.
+
+| Output | Example | Used for |
+|--------|---------|----------|
+| `VERSION_NAME` | `1.0.13` | Android `versionName`, iOS `MARKETING_VERSION` |
+| `VERSION_CODE` | `10013` | Android `versionCode` (`MAJOR*10000 + MINOR*100 + PATCH`) |
+| `IOS_BUILD_NUMBER` | `10013.42` | iOS `CURRENT_PROJECT_VERSION` (version code + workflow run number) |
+
+On a tag build the tag must match `package.json`, otherwise the workflow fails before anything is built or uploaded.
+
+### Release steps
+
+```bash
+npm version 1.0.14 --no-git-tag-version   # bumps package.json + package-lock.json
+git commit -am "Release 1.0.14"
+git tag v1.0.14
+git push origin main v1.0.14              # triggers Pages, GitHub Release, Google Play, TestFlight
+```
+
+No manual `versionCode` / `MARKETING_VERSION` bumps are needed for CI builds. The fallbacks in `android/app/build.gradle` and the Xcode project only apply to local builds.
