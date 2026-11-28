@@ -72,9 +72,9 @@ jobs:
           trap 'rm -rf "$CERT_DIR"' EXIT
           CERT_PATH="$CERT_DIR/cert.p12"
 
-          # Decode (strip any whitespace / line breaks the secret may contain)
-          printf '%s' "$P12_BASE64" | tr -d ' \r\n' | base64 -D > "$CERT_PATH"
-          echo "Decoded certificate: $(wc -c < "$CERT_PATH" | tr -d ' ') bytes, $(openssl version)"
+          # Decode tolerantly (quotes, "\n", line breaks, URL-safe); logs metadata only
+          node scripts/ciDecodeCertificate.js "$CERT_PATH"
+          openssl version
 
           # OpenSSL 3+ needs -legacy for RC2/3DES-encrypted .p12 files (LibreSSL has no such flag)
           p12() { openssl pkcs12 -legacy "$@" 2>/dev/null || openssl pkcs12 "$@"; }
