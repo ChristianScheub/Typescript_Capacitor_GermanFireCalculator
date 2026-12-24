@@ -6,14 +6,6 @@
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@babel/runtime",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@babel/runtime/LICENSE"
     },
-    "@capacitor-community/admob@8.5.1": {
-        "licenses": "MIT",
-        "repository": "https://github.com/capacitor-community/admob",
-        "publisher": "Masahiko Sakakibara",
-        "email": "sakakibara@rdlabo.jp",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor-community/admob",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor-community/admob/LICENSE"
-    },
     "@capacitor/android@8.7.2": {
         "licenses": "MIT",
         "repository": "https://github.com/ionic-team/capacitor",
@@ -46,39 +38,11 @@
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/share",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@capacitor/share/LICENSE"
     },
-    "@rdlabo/capacitor-docgen@0.4.1": {
-        "licenses": "MIT",
-        "repository": "https://github.com/rdlabo-team/capacitor-docgen",
-        "publisher": "Ionic Team",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/LICENSE"
-    },
-    "@rdlabo/ionic-theme-utils@0.1.5": {
-        "licenses": "MIT",
-        "repository": "https://github.com/rdlabo-dev/ionic-theme-utils",
-        "publisher": "Masahiko Sakakibara",
-        "email": "sakakibara@rdlabo.jp",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/ionic-theme-utils",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/ionic-theme-utils/LICENSE"
-    },
     "@types/react@19.3.4": {
         "licenses": "MIT",
         "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@types/react",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@types/react/LICENSE"
-    },
-    "@webview-native-ui/engine@1.3.0": {
-        "licenses": "MIT",
-        "repository": "https://github.com/webview-native-ui/engine",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@webview-native-ui/engine",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@webview-native-ui/engine/LICENSE"
-    },
-    "colorette@2.0.20": {
-        "licenses": "MIT",
-        "repository": "https://github.com/jorgebucaran/colorette",
-        "publisher": "Jorge Bucaran",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/colorette",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/colorette/LICENSE.md"
     },
     "csstype@3.2.4": {
         "licenses": "MIT",
@@ -87,14 +51,6 @@
         "email": "fredrik.nicol@gmail.com",
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/csstype",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/csstype/LICENSE"
-    },
-    "github-slugger@1.5.0": {
-        "licenses": "ISC",
-        "repository": "https://github.com/Flet/github-slugger",
-        "publisher": "Dan Flettre",
-        "email": "flettre@gmail.com",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/github-slugger",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/github-slugger/LICENSE"
     },
     "html-parse-stringify@4.0.1": {
         "licenses": "MIT",
@@ -119,14 +75,6 @@
         "email": "jan.muehlemann@gmail.com",
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/i18next/LICENSE"
-    },
-    "minimist@1.2.8": {
-        "licenses": "MIT",
-        "repository": "https://github.com/minimistjs/minimist",
-        "publisher": "James Halliday",
-        "email": "mail@substack.net",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/minimist",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/minimist/LICENSE"
     },
     "react-dom@19.3.1": {
         "licenses": "MIT",
@@ -166,13 +114,6 @@
         "private": true,
         "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update",
         "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/README.md"
-    },
-    "typescript@4.2.4": {
-        "licenses": "Apache-2.0",
-        "repository": "https://github.com/Microsoft/TypeScript",
-        "publisher": "Microsoft Corp.",
-        "path": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript",
-        "licenseFile": "/Users/christianscheub/ClaudeFolderWorking/fire-rechner-update/node_modules/@rdlabo/capacitor-docgen/node_modules/typescript/LICENSE.txt"
     },
     "typescript@6.0.3": {
         "licenses": "Apache-2.0",

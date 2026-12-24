@@ -14,7 +14,6 @@
     "prebuild": "node prebuild-check.js && npx license-checker --json --production --out src/legal/usedLibs/licenses.json"
   },
   "dependencies": {
-    "@capacitor-community/admob": "^8.5.1",
     "@capacitor/android": "^8.7.2",
     "@capacitor/core": "^8.7.2",
     "@capacitor/ios": "^8.7.2",

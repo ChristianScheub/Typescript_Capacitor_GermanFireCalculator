@@ -180,7 +180,6 @@ export default defineConfig([
 ## Used NPM Modules
 According to the command `npm list` you can see the deeper NPM modules used and which of these are used in the `licenses.json`.
 
-<br /> ├── @capacitor-community/admob@8.5.1
 <br /> ├── @capacitor/android@8.7.2
 <br /> ├── @capacitor/cli@8.7.2
 <br /> ├── @capacitor/core@8.7.2

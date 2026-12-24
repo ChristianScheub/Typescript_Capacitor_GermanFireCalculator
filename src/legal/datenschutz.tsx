@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 
 const Datenschutz: React.FC = () => {
   const { t } = useTranslation();
-  const lines = Array.from({ length: 34 }, (_, i) =>
+  const lines = Array.from({ length: 28 }, (_, i) =>
     t(`privacy.line_${i + 1}`)
   );
 
@@ -20,9 +20,6 @@ const Datenschutz: React.FC = () => {
               {lines.map((line) => (
                 <CodeToTextParser key={line} code={line} />
               ))}
-              <a href="https://policies.google.com/privacy">
-                Google: https://policies.google.com/privacy
-              </a>
               <br />
               <br />
               <br />
