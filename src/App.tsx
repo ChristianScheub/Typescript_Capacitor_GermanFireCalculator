@@ -9,7 +9,6 @@ import { WelcomeContainer } from "./container/Welcome/WelcomeContainer";
 import { welcomeService } from "./services/welcome";
 import type { Tab } from "./types/navigation/Tab";
 import "./App.css";
-import { AdManager } from "./services/Ads/AdManager";
 
 function AppShell() {
   const [activeTab, setActiveTab] = useState<Tab>("dashboard");
@@ -25,8 +24,6 @@ function AppShell() {
         <WelcomeContainer onAccept={() => setWelcomeAccepted(true)} />
       )}
       <main className="app-main">
-        {!welcomeAccepted && <AdManager />}
-
         {activeTab === "dashboard" && (
           <DashboardContainer onTabChange={handleTabChange} />
         )}
